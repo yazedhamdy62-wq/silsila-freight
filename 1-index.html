@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Silsila — Freight Group</title>
+<meta name="description" content="Silsila is a fictional ocean, air and road freight group. A demo landing page built with vanilla HTML, CSS and JavaScript.">
+<meta name="theme-color" content="#0A0B0D">
+<meta property="og:title" content="Silsila — Freight Group">
+<meta property="og:description" content="Freight moved like it's ours. Ocean, air and road freight booked and tracked from one screen.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/hero.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232439FF'/%3E%3Ctext x='16' y='23' font-family='Helvetica,Arial' font-size='19' font-weight='700' fill='%23fff' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter+Tight:wght@300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="progress"><span id="progressBar"></span></div>
+
+<a class="tab" href="#quote"><span>Silsila — Freight Group</span></a>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top">
+    <span class="brand__mark">S.</span>
+    <span class="brand__word">Silsila<em>Freight Group</em></span>
+  </a>
+  <nav class="nav__links" aria-label="Sections">
+    <a href="#services">Services</a>
+    <a href="#network">Network</a>
+    <a href="#tracking">Tracking</a>
+    <a href="#quote">Company</a>
+  </nav>
+  <a class="btn btn--sm" href="#quote">Get a quote</a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu__top">
+    <span class="menu__label">Menu</span>
+    <button class="menu__close" id="menuClose" aria-label="Close menu">Close</button>
+  </div>
+  <nav class="menu__links" aria-label="Menu">
+    <a href="#services" data-menu-link><span>01</span>Services</a>
+    <a href="#network" data-menu-link><span>02</span>Network</a>
+    <a href="#tracking" data-menu-link><span>03</span>Tracking</a>
+    <a href="#quote" data-menu-link><span>04</span>Company</a>
+  </nav>
+  <div class="menu__foot">
+    <span>hello@silsila.example</span>
+    <span>Port Said · Rotterdam · Jebel Ali</span>
+  </div>
+</div>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero__media">
+      <img src="assets/hero.jpg" alt="Aerial view of a container ship crossing deep blue water" id="heroImg" fetchpriority="high">
+    </div>
+    <div class="hero__shade"></div>
+
+    <div class="hero__meta">
+      <span>Port Said <i>→</i> Rotterdam</span>
+      <span class="hero__sep"></span>
+      <span class="hero__live">Day 3 of 9</span>
+      <span class="hero__coord">31.2°N 29.9°E</span>
+    </div>
+
+    <div class="hero__body">
+      <p class="eyebrow" data-reveal>Ocean · Air · Road — est. 2026</p>
+      <h1 class="hero__title">
+        <span class="line"><span data-line>Freight moved</span></span>
+        <span class="line"><span data-line>like it’s</span></span>
+        <span class="line"><span data-line class="blue">ours.</span></span>
+      </h1>
+      <div class="hero__foot">
+        <p class="hero__sub" data-reveal>Ocean, air and road freight booked and tracked from one screen. One crew owns your cargo from pickup to proof of delivery.</p>
+        <div class="hero__cta" data-reveal>
+          <a class="btn" href="#quote">Get a quote <i>→</i></a>
+          <a class="link" href="#tracking">Track a shipment</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__scroll"><span class="hero__scrollbar"></span>Scroll</div>
+  </section>
+
+  <!-- ============ TICKER ============ -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track" id="tickerTrack">
+      <span class="ticker__item"><i></i>Live — 2,418 containers in transit</span>
+      <span class="ticker__item">46 vessels at sea</span>
+      <span class="ticker__item">Average 9 days Port Said → Rotterdam</span>
+      <span class="ticker__item">12 countries cleared this week</span>
+      <span class="ticker__item">24/7 control tower</span>
+    </div>
+  </div>
+
+  <!-- ============ TRACKING ============ -->
+  <section class="track" id="tracking">
+    <div class="track__sticky">
+      <div class="track__top">
+        <div class="track__head">
+          <p class="eyebrow" data-reveal>01 — Live tracking</p>
+          <h2 data-reveal>Every leg,<br><span class="dim">in sight.</span></h2>
+        </div>
+        <div class="track__aside">
+          <span class="track__ref" data-reveal>Shipment <b>SL-8841</b> · 1 × 40ft</span>
+          <p class="lede" data-reveal>Scan, GPS and a real ETA on one line. When a berth window moves, your phone knows before the port does.</p>
+          <div class="track__stat" data-reveal>
+            <span class="n" id="onTime" data-count="98.6" data-decimals="1" data-suffix="%">0.0%</span>
+            <span class="l">On time, last 90 days</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="track__map">
+        <svg class="route" viewBox="0 0 900 300" fill="none" aria-hidden="true">
+          <path class="route__ghost" d="M40 214 C160 214 210 120 330 116 C450 112 500 196 620 186 C742 176 792 74 862 62"/>
+          <path class="route__line" id="routePath" d="M40 214 C160 214 210 120 330 116 C450 112 500 196 620 186 C742 176 792 74 862 62"/>
+          <circle class="route__dot" id="routeDot" r="7" cx="40" cy="214"/>
+        </svg>
+        <ul class="stops" id="stops">
+          <li><b>PSD</b><span>Port Said</span><em>Loaded · 18:40</em></li>
+          <li><b>ALX</b><span>Alexandria</span><em>Departed · 06:12</em></li>
+          <li><b>RTM</b><span>Rotterdam</span><em>Day 3 · on schedule</em></li>
+          <li><b>FXT</b><span>Felixstowe</span><em>ETA · day 9</em></li>
+        </ul>
+      </div>
+
+      <ul class="track__legend">
+        <li><b>Scan to scan</b><span>Gate, rail, quay, berth, customs — every handover gets a timestamp.</span></li>
+        <li><b>GPS + AIS</b><span>Vessel position fused with truck and rail telemetry.</span></li>
+        <li><b>ETA every 15 min</b><span>Recalculated against live berth windows, not published schedules.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="services" id="services">
+    <div class="services__head">
+      <p class="eyebrow" data-reveal>02 — Capabilities</p>
+      <h2 data-reveal><span class="dim">One crew.</span><br>Every leg.</h2>
+      <p class="lede" data-reveal>Four services under one roof, so nothing gets handed to a stranger halfway. One contract, one invoice, one number that answers at 3am.</p>
+    </div>
+
+    <ul class="rows" id="rows">
+      <li class="row">
+        <span class="row__num">01</span>
+        <span class="row__title">Ocean freight</span>
+        <span class="row__meta">FCL · LCL · Reefer</span>
+        <span class="row__arw">→</span>
+      </li>
+      <li class="row">
+        <span class="row__num">02</span>
+        <span class="row__title">Air freight</span>
+        <span class="row__meta">48h door to door</span>
+        <span class="row__arw">→</span>
+      </li>
+      <li class="row">
+        <span class="row__num">03</span>
+        <span class="row__title">Road &amp; rail</span>
+        <span class="row__meta">14 countries</span>
+        <span class="row__arw">→</span>
+      </li>
+      <li class="row">
+        <span class="row__num">04</span>
+        <span class="row__title">Customs &amp; storage</span>
+        <span class="row__meta">Brokerage · 3PL</span>
+        <span class="row__arw">→</span>
+      </li>
+      <li class="row row--more">
+        <span class="row__num"></span>
+        <span class="row__title">All capabilities</span>
+        <span class="row__meta"></span>
+        <span class="row__arw">→</span>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ============ NETWORK BAND ============ -->
+  <section class="band" id="network">
+    <div class="band__media">
+      <img src="assets/yard.jpg" alt="Aerial view of a container terminal at Jebel Ali" id="bandImg" loading="lazy">
+      <div class="band__cap"><b>Jebel Ali</b> — Terminal 2</div>
+      <div class="band__time">04:12 GST</div>
+    </div>
+    <div class="band__stats">
+      <div class="band__stat"><span class="n" data-count="120" data-suffix="+">0</span><span class="l">Ports served</span></div>
+      <div class="band__stat"><span class="n">24/7</span><span class="l">Control tower</span></div>
+      <div class="band__stat"><span class="n" data-count="9" data-suffix="d">0</span><span class="l">Port Said → Rotterdam</span></div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURES ============ -->
+  <section class="features">
+    <div class="features__media"><img src="assets/night.jpg" alt="Container terminal at night" id="featImg" loading="lazy"></div>
+    <div class="features__shade"></div>
+    <div class="features__inner">
+      <div class="features__head">
+        <p class="eyebrow" data-reveal>03 — Why Silsila</p>
+        <h2 data-reveal>Nothing moves<br><span class="dim">unseen.</span></h2>
+      </div>
+      <div class="grid" id="featureGrid">
+        <article class="card">
+          <span class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          </span>
+          <h3>One desk, one answer</h3>
+          <p>The same three people quote it, book it and answer when it goes sideways. No ticket queue between you and your cargo.</p>
+        </article>
+        <article class="card">
+          <span class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M2 12h4l3-7 4 14 3-7h6"/></svg>
+          </span>
+          <h3>Scan to scan visibility</h3>
+          <p>Every handover is a timestamp: gate, rail, quay, berth, customs. The same data we see is on your screen.</p>
+        </article>
+        <article class="card">
+          <span class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><path d="M9 13h6M9 17h4"/></svg>
+          </span>
+          <h3>Paperwork, handled</h3>
+          <p>Brokerage, certificates and declarations filed before the vessel sails, not after it berths.</p>
+        </article>
+        <article class="card">
+          <span class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 18V9M10 18V5M16 18v-6M22 18h-2"/></svg>
+          </span>
+          <h3>Priced before it ships</h3>
+          <p>All-in rates with surcharges named up front, so the invoice at the end is the quote you signed.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ QUOTE ============ -->
+  <section class="quote" id="quote">
+    <div class="quote__inner">
+      <p class="eyebrow" data-reveal>04 — Start here</p>
+      <h2 data-reveal>Let’s move<br><span class="blue">something.</span></h2>
+      <div class="quote__row" data-reveal>
+        <a class="btn btn--big" href="mailto:hello@silsila.example">Get a quote in 24h <i>→</i></a>
+        <p>Or write to <span class="u">hello@silsila.example</span><br>Port Said · Alexandria · Rotterdam · Jebel Ali</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot__brand">
+    <span class="brand__mark">S.</span>
+    <p>Silsila is a fictional freight brand. This page is a demo project built with vanilla HTML, CSS and JavaScript.</p>
+  </div>
+  <div class="foot__cols">
+    <div>
+      <h4>Services</h4>
+      <a href="#services">Ocean freight</a>
+      <a href="#services">Air freight</a>
+      <a href="#services">Road &amp; rail</a>
+      <a href="#services">Customs &amp; storage</a>
+    </div>
+    <div>
+      <h4>Company</h4>
+      <a href="#network">Network</a>
+      <a href="#tracking">Tracking</a>
+      <a href="#quote">Contact</a>
+    </div>
+    <div>
+      <h4>Elsewhere</h4>
+      <a href="#top">Back to top</a>
+      <a href="mailto:hello@silsila.example">hello@silsila.example</a>
+    </div>
+  </div>
+  <div class="foot__base">
+    <span>© 2026 Silsila Freight Group — demo</span>
+    <span>Port Said · 31.2°N 32.3°E</span>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
